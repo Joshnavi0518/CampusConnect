@@ -1,0 +1,251 @@
+:root {
+  --bg: #f4f7ff;
+  --bg-accent: #eef2ff;
+  --card: #ffffff;
+  --text: #1d2238;
+  --muted: #636b84;
+  --primary: #4f46e5;
+  --primary-dark: #4338ca;
+  --danger: #c62828;
+  --border: #e7e9f1;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, var(--bg-accent), var(--bg));
+  min-height: 100vh;
+  color: var(--text);
+}
+
+a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 32px 18px;
+}
+
+.app-title {
+  margin: 0 0 8px;
+  color: #1f2756;
+  font-size: 2rem;
+  letter-spacing: 0.4px;
+}
+
+.subtitle {
+  margin: 0 0 18px;
+  color: #525d8a;
+}
+
+.card {
+  background: var(--card);
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  margin-bottom: 16px;
+  box-shadow: 0 8px 30px rgba(11, 16, 32, 0.14);
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.row-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  color: #232949;
+}
+
+label {
+  display: block;
+  margin-top: 8px;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #2b3257;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  border: 1px solid #d5daf0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  background: #fbfcff;
+  font-size: 0.95rem;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid #c7ccff;
+  border-color: #8d96f7;
+}
+
+textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(120deg, var(--primary), #6366f1);
+  color: white;
+  padding: 10px 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.2s ease;
+}
+
+button:hover {
+  background: linear-gradient(120deg, var(--primary-dark), var(--primary));
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.25);
+  transform: translateY(-1px);
+}
+
+.secondary-btn {
+  width: auto;
+  background: #eef1ff;
+  color: #2f3a8f;
+  border: 1px solid #d8ddff;
+}
+
+.secondary-btn:hover {
+  background: #e2e7ff;
+  box-shadow: none;
+}
+
+.item {
+  border: 1px solid #e9ecf8;
+  border-radius: 10px;
+  padding: 12px;
+  margin-top: 10px;
+  background: #fcfdff;
+}
+
+.item p {
+  margin: 6px 0;
+  color: var(--muted);
+}
+
+.status-msg {
+  margin: 8px 0 16px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #eef7ff;
+  color: #24507a;
+  border: 1px solid #d5e8fb;
+}
+
+.error-text {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.auth-wrap {
+  max-width: 470px;
+  margin: 60px auto 0;
+}
+
+.topbar {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(41, 51, 90, 0.08);
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.page-subtitle {
+  margin: 4px 0 0;
+  color: var(--muted);
+}
+
+.profile-block {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(120deg, var(--primary), #7b7ff7);
+}
+
+.profile-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.profile-text span {
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-transform: capitalize;
+}
+
+@media (max-width: 768px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .row-between {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .profile-block {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .secondary-btn {
+    width: 100%;
+  }
+}
